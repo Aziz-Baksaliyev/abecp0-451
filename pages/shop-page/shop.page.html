@@ -7,8 +7,185 @@
     <title>Document</title>
   </head>
   <body>
-    <h1 class="text-3xl font-bold underline">
-      Hello world!
-    </h1>
+    <include id="header" src="../../components/header/header-component.html"></include>
+    
+    <div class="content p-6 h-screen flex justify-center">
+      <div class="w-full border p-4 flex">
+        <div class="w-[250px] h-full p-2 space-y-2">
+          <h2 class="text-4xl font-medium">Store</h2>
+          <input class="w-[233px] p-3 bg-gray-200 border border-gray-200 rounded-md" placeholder="Search.." type="text">
+
+          <h2 class="text-xl font-medium">By category</h2>
+          <ul class="space-y-2">
+            <div class="bg-gray-200 rounded-xl hover:bg-gray-400 hover:text-white cursor-pointer">
+              <li>
+                <button class="cursor-pointer px-3 py-2 w-full">Asus</button>
+              </li>
+            </div>
+            <div class="bg-gray-200 rounded-xl hover:bg-gray-400 hover:text-white cursor-pointer">
+              <li>
+                <button class="cursor-pointer px-3 py-2 w-full">Dell</button>
+              </li>
+            </div>
+            <div class="bg-gray-200 rounded-xl hover:bg-gray-400 hover:text-white cursor-pointer">
+              <li>
+              <button class="cursor-pointer px-3 py-2 w-full">Toshiba</button>
+              </li>
+            </div>
+          </ul>
+          <h2 class="text-xl font-medium">By rating</h2>
+          <ul>
+            <li class="flex space-x-1">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+            </li>
+            <li class="flex space-x-1">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+            </li>
+            <li class="flex space-x-1">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+            </li>
+            <li class="flex space-x-1">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+            </li>
+            <li class="flex">
+              <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+            </li>
+          </ul>
+        </div>
+        
+        <div class="flex-1 h-full p-4 space-y-2 overflow-y-auto">
+          <div class="p-3 w-full flex flex-wrap">
+            
+            <div class="w-1/3 p-2">
+              <div class="bg-gray-200 flex justify-center items-center py-4 flex-col">
+                <img class="w-[240px] h-[175px] bg-blue-300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJBbshi9qki99fpPID-y5-baOnIE0W-WHss_FeLcX0ZIjcriK80oe0iGbI&s=10" alt="">
+                <div class="w-full px-5">
+                  <p class="font-medium text-lg">Toshiba TW-BL90A4UZ(SS)</p>
+                  <ul>
+                    <li class="flex">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                    </li>
+                  </ul>
+                  <button class="bg-[#FF6C04] hover:bg-orange-600 cursor-pointer rounded-lg text-white px-3 py-2 w-full mt-2">Add to basket</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="w-1/3 p-2">
+              <div class="bg-gray-200 flex justify-center items-center py-4 flex-col">
+                <img class="w-[240px] h-[175px] bg-blue-300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi6K8reO74AAcITcywJvyV54Zv2WPGLxTHXoPe1IKv4f4Q4yaDudfkBuA&s=10" alt="">
+                <div class="w-full px-5">
+                  <p class="font-medium text-lg">Xiaomi 17 Pro Max</p>
+                  <ul>
+                    <li class="flex">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                    </li>
+                  </ul>
+                  <button class="bg-[#FF6C04] hover:bg-orange-600 cursor-pointer rounded-lg text-white px-3 py-2 w-full mt-2">Add to basket</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="w-1/3 p-2">
+              <div class="bg-gray-200 flex justify-center items-center py-4 flex-col">
+                <img class="w-[240px] h-[175px] bg-blue-300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMNVocJYCvRFsgTisamp5_rV8DQrg5ljIwVjwXpSM2zQ&s=10" alt="">
+                <div class="w-full px-5">
+                  <p class="font-medium text-lg">Asus Zenbook 14</p>
+                  <ul>
+                    <li class="flex">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                    </li>
+                  </ul>
+                  <button class="bg-[#FF6C04] hover:bg-orange-600 cursor-pointer rounded-lg text-white px-3 py-2 w-full mt-2">Add to basket</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="w-1/3 p-2">
+              <div class="bg-gray-200 flex justify-center items-center py-4 flex-col">
+                <img class="w-[240px] h-[175px] bg-blue-300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIYVADKPbKslj00P35x1C7JLA3MR4bhBmLFVz_MjjORw&s=10" alt="">
+                <div class="w-full px-5">
+                  <p class="font-medium text-lg">Google Pixel 10 Pro XL</p>
+                  <ul>
+                    <li class="flex">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                    </li>
+                  </ul>
+                  <button class="bg-[#FF6C04] hover:bg-orange-600 cursor-pointer rounded-lg text-white px-3 py-2 w-full mt-2">Add to basket</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="w-1/3 p-2">
+              <div class="bg-gray-200 flex justify-center items-center py-4 flex-col">
+                <img class="w-[240px] h-[175px] bg-blue-300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCdNnZl9jPU8be4JOzcEuSbDncdnN4XmDD3Pd_3ELOPguLerOYGYHvt6OB&s=10" alt="">
+                <div class="w-full px-5">
+                  <p class="font-medium text-lg">Dell Inspiron 16 5640</p>
+                  <ul>
+                    <li class="flex">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                    </li>
+                  </ul>
+                  <button class="bg-[#FF6C04] hover:bg-orange-600 cursor-pointer rounded-lg text-white px-3 py-2 w-full mt-2">Add to basket</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="w-1/3 p-2">
+              <div class="bg-gray-200 flex justify-center items-center py-4 flex-col">
+                <img class="w-[240px] h-[175px] bg-blue-300" src="https://static.webx.pk/files/87161/Images/101-czone.com.pk-1540-16625-310724100244-87161-2463139-031025065522.webp" alt="">
+                <div class="w-full px-5">
+                  <p class="font-medium text-lg">Bloody W60 Max Mini</p>
+                  <ul>
+                    <li class="flex">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                    </li>
+                  </ul>
+                  <button class="bg-[#FF6C04] hover:bg-orange-600 cursor-pointer rounded-lg text-white px-3 py-2 w-full mt-2">Add to basket</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <include id="footer" src="../../components/footer/footer-components.html"></include>
+    <script type="module" src="../../utils/include.js"></script>
   </body>
 </html>

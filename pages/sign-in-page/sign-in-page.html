@@ -7,8 +7,22 @@
     <title>Document</title>
   </head>
   <body>
-    <h1 class="text-3xl font-bold underline">
-      Hello world!
-    </h1>
+    <include id="header" src="../../components/header/header-component.html"></include>
+
+    <div class="content h-screen flex items-center justify-center">
+      <form class="w-[400px] p-3 space-y-3">
+        <h2 class="font-medium text-4xl text-center">Log in</h2>
+        <p>Username</p>
+        <input type="text" class="w-full bg-white border border-gray-300 rounded-md px-1 py-2">
+        <p>Password</p>
+        <input type="text" class="w-full bg-white border border-gray-300 rounded-md px-1 py-2">
+
+        <button type="submit" class="w-full py-3 bg-[#DB4444] text-white rounded-md font-medium hover:bg-red-600 cursor-pointer">Log in</button>
+        <p class="font-medium text-center">Don't have an account? <a class="text-[#DB4444]" href="#">Sign up</a></p>
+      </form>
+    </div>
+
+    <include id="footer" src="../../components/footer/footer-components.html"></include>
+    <script type="module" src="../../utils/include.js"></script>
   </body>
 </html>

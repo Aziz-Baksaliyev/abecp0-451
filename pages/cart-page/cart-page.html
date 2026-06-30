@@ -7,8 +7,95 @@
     <title>Document</title>
   </head>
   <body>
-    <h1 class="text-3xl font-bold underline">
-      Hello world!
-    </h1>
+    <include id="header" src="../../components/header/header-component.html"></include>
+
+    <div class="content h-screen flex p-4 items-center justify-center">
+      <div class="w-full h-full">
+
+        <div class="h-[70%] p-4 w-full">
+          <h2 class="text-3xl font-medium">Cart</h2>
+          <table class="w-full text-left">
+              <tr class="px-3 py-2">
+                <th class="px-3 py-2">Image</th>
+                <th class="px-3 py-2">Brand</th>
+                <th class="px-3 py-2">Model</th>
+                <th class="px-3 py-2">Price</th>
+                <th class="px-3 py-2">Count</th>
+                <th class="px-3 py-2">Actions</th>
+              </tr>
+              <tr class="bg-gray-200 hover:bg-gray-300">
+                <td class="px-3 py-2">
+                  <img class="w-[100px] h-[100px]" src="https://almali.az/wp-content/uploads/2025/09/816124-Product-0-I-638930469004888934-5.webp" alt="">
+                </td>
+                <td class="px-3 py-2">Iphone 17 Pro Max 1TB/12GB</td>
+                <td class="px-3 py-2">17 Pro Max</td>
+                <td class="px-3 py-2">$1 599</td>
+                <td class="px-3 py-2">1</td>
+                <td class="px-3 py-2">
+                  <button class="text-white bg-[#4406FF] hover:bg-purple-800 cursor-pointer rounded-lg px-5 py-2">Edit</button>
+                  <button class="text-white bg-[#FF0606] hover:bg-red-800 cursor-pointer rounded-lg px-3 py-2">Delete</button>
+                </td>
+              </tr>
+              <tr class="bg-gray-200 hover:bg-gray-300">
+                <td class="px-3 py-2">
+                  <img class="w-[100px] h-[100px]" src="https://storage.irshad.az/products/resized/mBTDGtefhYzBcYl9qbSdi1ypsT5knKDkOCTd1l72.png" alt="">
+                </td>
+                <td class="px-3 py-2">Samsung S26 Ultra 512/12GB</td>
+                <td class="px-3 py-2">S26 Ultra</td>
+                <td class="px-3 py-2">$1 499</td>
+                <td class="px-3 py-2">2</td>
+                <td class="px-3 py-2">
+                  <button class="text-white bg-[#4406FF] hover:bg-purple-800 cursor-pointer rounded-lg px-5 py-2">Edit</button>
+                  <button class="text-white bg-[#FF0606] hover:bg-red-800 cursor-pointer rounded-lg px-3 py-2">Delete</button>
+                </td>
+              </tr>
+              <tr class="bg-gray-200 hover:bg-gray-300">
+                <td class="px-3 py-2">
+                  <img class="w-[100px] h-[100px]" src="https://www.w-t.az/storage/products/2026/06/yT0HFSZTOBkmUuU59MgfKuWS2GcsqBTdlxUbrpZp-full.jpg" alt="">
+                </td>
+                <td class="px-3 py-2">Xiaomi 17T 256/12GB</td>
+                <td class="px-3 py-2">17T</td>
+                <td class="px-3 py-2">$616</td>
+                <td class="px-3 py-2">1</td>
+                <td class="px-3 py-2">
+                  <button class="text-white bg-[#4406FF] hover:bg-purple-800 cursor-pointer rounded-lg px-5 py-2">Edit</button>
+                  <button class="text-white bg-[#FF0606] hover:bg-red-800 cursor-pointer rounded-lg px-3 py-2">Delete</button>
+                </td>
+              </tr>
+              <tr class="bg-gray-200 hover:bg-gray-300">
+                <td class="px-3 py-2">
+                  <img class="w-[140px] h-[100px]" src="https://revendo.ch/cdn/shop/files/google-pixel-10-pro-xl-google-tensor-g5-3-nm-10-pro-xl-jade-gruen-guenstig-gebraucht-kaufen-00.png?v=1773081346" alt="">
+                </td>
+                <td class="px-3 py-2">Google Pixel 10 Pro XL 512/16GB</td>
+                <td class="px-3 py-2">10 Pro XL</td>
+                <td class="px-3 py-2">$1319</td>
+                <td class="px-3 py-2">3</td>
+                <td class="px-3 py-2">
+                  <button class="text-white bg-[#4406FF] hover:bg-purple-800 cursor-pointer rounded-lg px-5 py-2">Edit</button>
+                  <button class="text-white bg-[#FF0606] hover:bg-red-800 cursor-pointer rounded-lg px-3 py-2">Delete</button>
+                </td>
+              </tr>
+              <tr class="bg-gray-200 hover:bg-gray-300">
+                <td class="px-3 py-2">
+                  <img class="w-[100px] h-[100px]" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwBZY37AQNrzFF_5nORFw-gjymUNohcbN-oxPIkZT-KQ&s=10" alt="">
+                </td>
+                <td class="px-3 py-2">Honor Magic 7 256/12GB</td>
+                <td class="px-3 py-2">Magic 7</td>
+                <td class="px-3 py-2">$899</td>
+                <td class="px-3 py-2">2</td>
+                <td class="px-3 py-2">
+                  <button class="text-white bg-[#4406FF] hover:bg-purple-800 cursor-pointer rounded-lg px-5 py-2">Edit</button>
+                  <button class="text-white bg-[#FF0606] hover:bg-red-800 cursor-pointer rounded-lg px-3 py-2">Delete</button>
+                </td>
+              </tr>
+          </table>
+        </div>
+
+      </div>
+    </div>
+
+    <include id="footer" src="../../components/footer/footer-components.html"></include>
+
+    <script type="module" src="../../utils/include.js"></script>>
   </body>
 </html>

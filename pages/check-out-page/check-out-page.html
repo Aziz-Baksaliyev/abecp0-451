@@ -7,8 +7,81 @@
     <title>Document</title>
   </head>
   <body>
-    <h1 class="text-3xl font-bold underline">
-      Hello world!
-    </h1>
+    <include id="header" src="../../components/header/header-component.html"></include>
+
+    <div class="content h-screen flex items-center justify-center p-4">
+      <div class="border w-full h-full flex">
+
+        <div class="h-full w-[50%] p-4">
+          <p class="text-xl mb-2" for="">First name</p>
+          <input class="bg-white border w-full rounded-lg px-3 py-2" type="text">
+          <p class="text-xl mb-2" for="">Last name</p>
+          <input class="bg-white border w-full rounded-lg px-3 py-2" type="text">
+          <p class="text-xl mb-2" for="">State</p>
+          <select class="bg-white border w-full rounded-lg px-3 py-2" name="" id="">
+            <option value="">Choose..</option>
+            <option value="">California</option>
+          </select>
+          <p class="text-xl mb-2" for="">City</p>
+          <input class="bg-white border w-full rounded-lg px-3 py-2" type="text">
+          <p class="text-xl mb-2" for="">Address</p>
+          <input class="bg-white border w-full rounded-lg px-3 py-2" type="text">
+          <p class="text-xl mb-2" for="">Zip</p>
+          <input class="bg-white border w-[200px] rounded-lg px-3 py-2" type="text">
+          <p class="text-xl mb-2" for="">Tel</p>
+          <input class="bg-white border w-full rounded-lg px-3 py-2" type="text">
+          <p class="text-xl mb-2" for="">Email</p>
+          <input class="bg-white border w-full rounded-lg px-3 py-2" type="text">
+
+          <div class="flex items-center space-x-1 py-2">
+            <input class="cursor-pointer w-5 h-5" type="checkbox">
+            <span>Agree to terms and conditions</span>
+          </div>
+
+        </div>
+
+        <div class="h-full w-[50%]">
+          <img class="w-full" src="../../public/images/cards.png" alt="">
+          <p class="text-xl mb-2" for="">Card number</p>
+          <input class="bg-white border w-full rounded-lg px-3 py-2" type="text">
+
+          <div class="flex space-x-1 items-center justify-center">
+            <div>
+              <p class="text-xl mb-2" for="">Expiration(MM)</p>
+              <input class="bg-white border w-full rounded-lg px-3 py-2" type="text">
+            </div>
+            <div>
+              <p class="text-xl mb-2" for="">Expiration(YY)</p>
+              <input class="bg-white border w-full rounded-lg px-3 py-2" type="text">
+            </div>
+            <div>
+              <p class="text-xl mb-2" for="">Card security code</p>
+              <input class="bg-white border w-full rounded-lg px-3 py-2" type="text">
+            </div>
+          </div>
+
+          <p class="flex justify-center py-4 text-xl">
+            <span class="pr-65">Subtotal</span>
+            <span>$189.9699999999997</span>
+          </p>
+          <hr>
+          <p class="flex justify-center py-4 text-xl">
+            <span class="pr-100">Shipping</span>
+            <span>FREE</span>
+          </p>
+          <hr>
+          <p class="flex justify-center py-4 text-xl">
+            <span class="pr-72">Total</span>
+            <span>$189.9699999999997</span>
+          </p>
+          <hr>
+          <button class="ml-120 bg-[#DB4444] hover:bg-red-600 text-white cursor-pointer font-medium text-lg rounded-md px-3 py-2 mt-2 w-[200px]">Place order</button>
+        </div>
+      </div>
+    </div>
+
+    <include id="footer" src="../../components/footer/footer-components.html"></include>
+
+    <script type="module" src="../../utils/include.js"></script>
   </body>
 </html>
