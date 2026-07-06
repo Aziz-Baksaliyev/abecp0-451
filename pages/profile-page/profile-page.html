@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Profile</title>
+  </head>
+  <body>
+    <include id='header' src='../../components/header/header-component.html'></include>
+
+    <div class='content p-4 h-screen flex items-center justify-center'>
+        <div class='w-full h-full p-4'>
+            <button class='px-3 py-2 bg-[#DB4444] hover:bg-red-600 text-white text-xl rounded-lg cursor-pointer'>User products</button>
+
+            <div class='p-4 text-2xl font-bold w-full my-4'>
+                <h2 class='text-2xl font-bold text-red-500'>User details</h2>
+
+                <p>name: Tural</p>
+                <p>surname: Qurbanov</p>
+                <p>username: tural1992</p>
+                <p>email: tural92@gmail.com</p>
+            </div>
+        </div>
+    </div>
+    <include id="footer" src="../../components/footer/footer-components.html"></include>
+
+    <script type="module" src="../../utils/include.js"></script>
+  </body>
+</html>

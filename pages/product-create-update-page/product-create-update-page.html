@@ -4,11 +4,37 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <title>Document</title>
+    <title>Product Create/Edit</title>
   </head>
   <body>
-    <h1 class="text-3xl font-bold underline">
-      Hello world!
-    </h1>
+    <include id="header" src="../../components/header/header-component.html"></include>
+
+    <div class="content h-screen flex items-center justify-center">
+      <form class="w-[400px] p-3 space-y-3">
+        <h2 class="font-medium text-4xl text-center">Create product</h2>
+        <p>Brand</p>
+        <input type="text" class="w-full bg-white border border-gray-300 rounded-md px-1 py-2">
+        <p>Model</p>
+        <input type="text" class="w-full bg-white border border-gray-300 rounded-md px-1 py-2">
+        <p>Category</p>
+        <input type="text" class="w-full bg-white border border-gray-300 rounded-md px-1 py-2">
+        <p>Description</p>
+        <input type="text" class="w-full bg-white border border-gray-300 rounded-md px-1 py-2">
+        <p>Price</p>
+        <input type="text" class="w-full bg-white border border-gray-300 rounded-md px-1 py-2">
+        <p>Rating</p>
+        <input type="text" class="w-full bg-white border border-gray-300 rounded-md px-1 py-2">
+        <p>Image URL</p>
+        <input type="text" class="w-full bg-white border border-gray-300 rounded-md px-1 py-2">
+        <p>Preview</p>
+        <div class="flex space-x-1">  
+          <button type="submit" class="px-5 py-2 bg-blue-600 text-white rounded-md font-medium hover:bg-blue-700 cursor-pointer">Save</button>
+          <button type="submit" class="px-4 py-2 bg-yellow-500 rounded-md font-medium hover:bg-red-600 cursor-pointer">Reset</button>
+        </div>
+      </form>
+    </div>
+
+    <include id="footer" src="../../components/footer/footer-components.html"></include>
+    <script type="module" src="../../utils/include.js"></script>
   </body>
 </html>

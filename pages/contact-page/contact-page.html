@@ -1,14 +1,53 @@
-v<!doctype html>
+<!doctype html>
 <html>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <title>Document</title>
+    <title>Contact</title>
   </head>
   <body>
-    <h1 class="text-3xl font-bold underline">
-      Hello world!
-    </h1>
+    <include id="header" src="../../components/header/header-component.html"></include>
+
+    <div class="content h-screen flex p-4 items-center justify-center">
+      <div class="w-full h-full border p-4">
+        <div class="flex space-x-1">
+          <h2 class="text-gray-500 text-xl">Home /</h2>
+          <h2 class="text-xl font-medium">Contact</h2>
+        </div>
+        <div class="w-full h-[700px] flex">
+
+          <div class="w-[30%] h-full">
+            <img src="../../public/images/to-us.png" alt="">
+          </div>
+
+          <div class="w-[70%] h-full flex items-center justify-around">
+            <div class="shadow p-4 border w-[80%] h-[80%]">
+              <ul class="flex justify-between">
+                <li>
+                  <p>Your Name</p>
+                  <input class="px-3 py-2 border bg-white border-gray-200 rounded-md" type="text">
+                </li>
+                <li>
+                  <p>Your Email</p>
+                  <input class="px-3 py-2 border bg-white border-gray-200 rounded-md" type="text">
+                </li>
+                <li>
+                  <p>Your Phone</p>
+                  <input class="px-3 py-2 border bg-white border-gray-200 rounded-md" type="text">
+                </li>
+              </ul>
+              <p>Your Message</p>
+              <textarea class="bg-white border h-[200px] w-full border-gray-200 rounded-md" cols="5" name="" id=""></textarea>
+              <button class="bg-[#DB4444] cursor-pointer px-3 py-2 hover:bg-red-500 rounded-xs text-white ml-150 mt-2">Send Message</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <include id="footer" src="../../components/footer/footer-components.html"></include>
+    <script type="module" src="../../utils/include.js"></script>
   </body>
 </html>

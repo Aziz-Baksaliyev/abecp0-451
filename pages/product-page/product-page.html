@@ -4,11 +4,126 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <title>Document</title>
+    <title>Product</title>
   </head>
   <body>
-    <h1 class="text-3xl font-bold underline">
-      Hello world!
-    </h1>
+    <include id="header" src="../../components/header/header-component.html"></include>
+
+    <div class="content h-screen p-4 flex items-center justify-center">
+
+      <div class="w-full h-full">
+        <div class="w-full h-[60%] p-4 flex flex-col">
+          <h2 class="text-4xl font-medium pb-4">Product page</h2>
+
+          <div class="flex w-full flex-1">
+
+            <div class="w-[25%] h-full">
+              <img class="w-full h-[300px]" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWiLMFJ93puEZ1KCCZyVDMG2-18rjIge1a-hn_DjC0j2f2qmBUlEkT6q4&s=10" alt="">
+            </div>
+
+            <div class="p-4">
+              <h2 class="text-2xl font-bold">Acer Aspire 3</h2>
+              <div class="flex items-center space-x-2">
+              <ul>
+                <li class="flex space-x-1">
+                  <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+                  <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+                  <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+                  <img class="w-[30px] h-[30px]" src="../../public/svg/star.svg" alt="">
+                </li>
+              </ul>
+
+            <span>(150 reviews)</span>
+            <span>|</span>
+            <span class="text-green-500">In Stock</span>
+          </div>
+          <p class="text-4xl py-4">$399.99</p>
+          <p class="text-lg">Acer Aspire 3 | 2023, 16GB RAM 15.6 Full HD Intel Core i3</p>
+          <hr class="my-4">
+          
+          <button class="px-3 py-2 bg-[#DB4444] hover:bg-red-500 cursor-pointer rounded-lg text-white text-xl font-medium w-[200px]">Add to cart</button>
+
+          <div class="border p-4 flex space-x-3 mt-2">
+            <img src="../../public/svg/icon-delivery.svg" alt="">
+            <p class="flex flex-col">
+              <span>Free Delivery</span>
+              <a href="#" class="underline">Enter your postal code for Delivery Availability</a>
+            </p>
+            </div>
+            <div class="border p-4 flex space-x-3">
+            <img src="../../public/svg/icon-return.svg" alt="">
+            <p class="flex flex-col">
+              <span>Return Delivery</span>
+              <span>Free 30 Days Delivery Returns. <a class="underline" href="#">Details</a></span>
+            </p>
+            </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="w-full h-[40%] p-4">
+          <h2 class="text-[#DB4444] font-medium">Related Item</h2>
+        <div class="flex">
+          <div class="w-1/3 p-2 h-[50px]">
+              <div class="flex justify-center items-center py-4 flex-col">
+                <img class="w-[240px] h-[175px] bg-blue-300" src="https://static.webx.pk/files/87161/Images/101-czone.com.pk-1540-16625-310724100244-87161-2463139-031025065522.webp" alt="">
+                <div class="w-full px-5">
+                  <p class="font-medium text-lg">Bloody W60 Max Mini</p>
+                  <ul>
+                    <li class="flex">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="w-1/3 p-2">
+              <div class="flex justify-center items-center py-4 flex-col">
+                <img class="w-[240px] h-[175px] bg-blue-300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCdNnZl9jPU8be4JOzcEuSbDncdnN4XmDD3Pd_3ELOPguLerOYGYHvt6OB&s=10" alt="">
+                <div class="w-full px-5">
+                  <p class="font-medium text-lg">Dell Inspiron 16 5640</p>
+                  <ul>
+                    <li class="flex">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="w-1/3 p-2">
+              <div class="flex justify-center items-center py-4 flex-col">
+                <img class="w-[240px] h-[175px] bg-blue-300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIYVADKPbKslj00P35x1C7JLA3MR4bhBmLFVz_MjjORw&s=10" alt="">
+                <div class="w-full px-5">
+                  <p class="font-medium text-lg">Google Pixel 10 Pro XL</p>
+                  <ul>
+                    <li class="flex">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                      <img class="w-[20px] h-[20px]" src="../../public/svg/star.svg" alt="">
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <include id="footer" src="../../components/footer/footer-components.html"></include>
+
+    <script type="module" src="../../utils/include.js"></script>
   </body>
 </html>
